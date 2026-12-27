@@ -1,0 +1,34 @@
+Redis : Remote dict server
+
+
+dictionary:
+{
+  "name": "Sharon"
+}
+
+Keywords :
+  set 
+  get
+  del 
+  exists
+  incr
+  decr
+
+TTL : Time to live / Expiration
+
+set name job ex 10
+
+ttl name
+
+
+Redis Architecture:
+  cache miss
+  cache hit
+  cache Aside
+
+
+Redis Data stature :
+  Hash
+  List
+  set
+  
